@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+# Local IDE files
+.idea/
+.vscode/
+
+# Model outputs
+results/
+
+# Python virtual environments
+.venv/
+venv/
+env/
