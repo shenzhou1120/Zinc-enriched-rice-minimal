@@ -58,7 +58,22 @@ C:/Users/91373/anaconda3/envs/wofost/python.exe main.py
 - `Field_2/field2_sumZnbotdata.csv`
 - `extract_data.csv`
 
-## 5. 常见问题
+## 5. 已补充的实验模型代码
+
+
+- 十年连续情景模拟土壤锌浓度比较：
+  - 入口：`scripts/run_ten_years.py`
+- 不同施锌情景下精米锌浓度比较：
+  - 情景模拟入口：`scripts/simqingjing20251105.py`
+
+建议使用 `wofost` 环境运行：
+
+```bash
+C:/Users/91373/anaconda3/envs/wofost/python.exe scripts/run_ten_years.py
+C:/Users/91373/anaconda3/envs/wofost/python.exe scripts/simqingjing20251105.py
+```
+
+## 6. 常见问题
 
 1. `FileNotFoundError: ... crop_input ...`  
    请确认在项目根目录运行，且 `crop_input/` 存在。
